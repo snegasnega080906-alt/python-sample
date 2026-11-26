@@ -6,12 +6,12 @@ pipeline{
                 echo "build start"
             }
         }
-        stages('test'){
+        stage('test'){
             steps{
                 sh "python3 --version"
             }
         }
-        stages('deploy'){
+        stage('deploy'){
             steps{
                 sh "python3 app.py"
             }
